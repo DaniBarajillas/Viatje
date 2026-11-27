@@ -11,4 +11,13 @@ En este trabajo, habiamos de explicar 6 herramientas de la suite de google.
 **Google Docs**, sirve para crear, editar y guardar documentos. Es muy util para estudiantes y trabajadores para crear textos y informes
 <img width="300" height="300" alt="imatge" src="https://github.com/user-attachments/assets/7b940a1f-429d-4728-94aa-7895241c4b49" />
 
-**Google Slides**, util para hacer diferentes presentaciones, sobretodo en el ambitoe scolar, siendo asi bastante util para los estudiantes. Tambien e
+**Google Slides**, util para hacer diferentes presentaciones, sobretodo en el ambitoe scolar, siendo asi bastante util para los estudiantes. Tambien se pueden crear presentaciones mas serias en esta aplicacion.
+<img width="473" height="456" alt="imatge" src="https://github.com/user-attachments/assets/465d9761-096f-4050-a768-ae1185c80b07" />
+
+**Google Sheets**, tiene como utilidad principal crear proyectos estadisticos, aun que tambien se puede utilizar para hacer horarios, presupuestos y recopilacion de datos. Sirve sobretodo en el ambito empresarial, pero tambien es util en las escuelas para diferentes proyectos.
+<img width="467" height="428" alt="imatge" src="https://github.com/user-attachments/assets/80ead2af-f4c7-46b8-a7df-b42f40aff73b" />
+
+**Google Forms**, es la forma mas sencilla de hacer formularios mediante la suite de Google. Deja crearlos y exportarlos a Google Sheets luego de tener las respuestas. Es especialmente util cuando se quieren conseguir datos. 
+<img width="738" height="414" alt="imatge" src="https://github.com/user-attachments/assets/de6cb0c6-a845-4b28-b588-0aec1b272c42" />
+
+**Google Drive**, la aplicacion mas util cuando se deben hacer cambio
