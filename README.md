@@ -12,6 +12,7 @@ En este trabajo, habiamos de explicar 6 herramientas de la suite de google.
 <img width="300" height="300" alt="imatge" src="https://github.com/user-attachments/assets/7b940a1f-429d-4728-94aa-7895241c4b49" />
 
 **Google Slides**, util para hacer diferentes presentaciones, sobretodo en el ambitoe scolar, siendo asi bastante util para los estudiantes. Tambien se pueden crear presentaciones mas serias en esta aplicacion.
+
 <img width="473" height="456" alt="imatge" src="https://github.com/user-attachments/assets/465d9761-096f-4050-a768-ae1185c80b07" />
 
 **Google Sheets**, tiene como utilidad principal crear proyectos estadisticos, aun que tambien se puede utilizar para hacer horarios, presupuestos y recopilacion de datos. Sirve sobretodo en el ambito empresarial, pero tambien es util en las escuelas para diferentes proyectos.
