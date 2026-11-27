@@ -16,9 +16,15 @@ En este trabajo, habiamos de explicar 6 herramientas de la suite de google.
 <img width="473" height="456" alt="imatge" src="https://github.com/user-attachments/assets/465d9761-096f-4050-a768-ae1185c80b07" />
 
 **Google Sheets**, tiene como utilidad principal crear proyectos estadisticos, aun que tambien se puede utilizar para hacer horarios, presupuestos y recopilacion de datos. Sirve sobretodo en el ambito empresarial, pero tambien es util en las escuelas para diferentes proyectos.
+
 <img width="467" height="428" alt="imatge" src="https://github.com/user-attachments/assets/80ead2af-f4c7-46b8-a7df-b42f40aff73b" />
 
 **Google Forms**, es la forma mas sencilla de hacer formularios mediante la suite de Google. Deja crearlos y exportarlos a Google Sheets luego de tener las respuestas. Es especialmente util cuando se quieren conseguir datos. 
+
 <img width="738" height="414" alt="imatge" src="https://github.com/user-attachments/assets/de6cb0c6-a845-4b28-b588-0aec1b272c42" />
 
-**Google Drive**, la aplicacion mas util cuando se deben hacer cambio
+**Google Drive**, la aplicacion mas util cuando se deben guardar proyectos en la nube. Se usa principalmente para compartir los proyectos de las otras herramientas del suite, es usado por cualquiera pero brilla en los ambitos tanto escolares como empresariales.
+
+<img width="1000" height="500" alt="imatge" src="https://github.com/user-attachments/assets/f370c8b8-fdc8-4d74-81fe-6eec0b7e52ec" />
+
+**Google Hotels**, una aplicació gens coneguda de Google que serveix per comprar hotels i alquilar-los. Serveix sobretot per a gent que viatja frequentment.
