@@ -59,7 +59,56 @@ Para crear los filtros, se deben crear desde el apartado princiapl de Gmail, en 
 
 <img width="540" height="512" alt="image" src="https://github.com/user-attachments/assets/8a0406b7-377e-4700-940b-03cf32722059" />
 
+Una vez clicado, saldra mas informacion, dentro de "Conté les paraules" se pone la palabra que quieras filtrar, en este caso, "Puig".
+
 <img width="529" height="445" alt="image" src="https://github.com/user-attachments/assets/99b4e677-d1bd-46fe-873e-00abd385b765" />
+
+Cuando tengas tu filtro ya preparado, se clica a "Crea un filtre" para crearlo.
+
+<img width="526" height="405" alt="image" src="https://github.com/user-attachments/assets/be2932ba-e9f6-4289-aa60-432999d10bf1" />
+
+Saldra una nueva interfaz, para aplicar el filtro dentro de la etiqueta, se clica en "Aplica la etiqueta" y al nombre de la etiqueta.
+
+<img width="542" height="503" alt="image" src="https://github.com/user-attachments/assets/3b95c326-9493-456d-8ad7-a271a560eb68" />
+
+Ahora, para crear los demas filtros, se hace el mismo procedimiento, pero cambiando las palabras por lo deseado.
+
+Si se quiere revisar todos los filtros creados, se tienen que seguir una serie de pasos. Primeramente, se clica al engranaje de arriba a la derecha de la interfaz.
+
+<img width="555" height="529" alt="image" src="https://github.com/user-attachments/assets/f7fa8c5b-92ce-425b-83cf-02d875f230d9" />
+
+Luego, se clica a "Mostrar toda la configuración"
+
+<img width="554" height="521" alt="image" src="https://github.com/user-attachments/assets/f1a3222a-9609-4fea-9bd2-4f934461ef36" />
+
+Cuando se clique, se abrira un nuevo menu. Se le debe de dar a "Filtros y direcciones bloqueadas"
+
+<img width="549" height="504" alt="image" src="https://github.com/user-attachments/assets/9db4ae47-bf32-4de9-bbb3-fb1017c3455c" />
+
+Ahora, se podran ver todos los filtros dentro de tu cuenta de Gmail. 
+<img width="549" height="518" alt="image" src="https://github.com/user-attachments/assets/e930b112-735d-4dd8-93aa-e637a05ceca5" />
+
+# Respuesta automatica "De vacaciones"
+
+Para activar una respuesta automatica, en este caso, "Estic de vacances", se tiene que activar dentro del correo de gmail.
+
+Primeramente, se clica al engranaje en la parte superior derecha de la interfaz.
+
+<img width="551" height="522" alt="image" src="https://github.com/user-attachments/assets/c1dd31b3-8360-4120-bf82-5321d425ea60" />
+
+Luego, se clica a "mostra tota la configuració"
+
+<img width="537" height="510" alt="image" src="https://github.com/user-attachments/assets/39ac28bc-00a1-4267-ae45-8f552ccfd165" />
+
+Una vez dentro, asegurate de estar en la parte "general", y despues, arrastra el cursor has
+
+
+
+
+
+
+
+
 
 
 
