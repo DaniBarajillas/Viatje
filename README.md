@@ -100,7 +100,17 @@ Luego, se clica a "mostra tota la configuració"
 
 <img width="537" height="510" alt="image" src="https://github.com/user-attachments/assets/39ac28bc-00a1-4267-ae45-8f552ccfd165" />
 
-Una vez dentro, asegurate de estar en la parte "general", y despues, arrastra el cursor has
+Una vez dentro, asegurate de estar en la parte "general", y despues, arrastra el cursor hasta el final. Se podra observar como hay un apartado donde pone "Resposta automatica desactivada". Si lo esta, activala
+
+<img width="548" height="522" alt="image" src="https://github.com/user-attachments/assets/72f0886b-5671-4b8f-af66-ed9b9fca830e" />
+
+Dentro del apartado "Missatge" se escribe el mensaje que quieras que se envie automaticamente cuando esta opcion este activada. En mi caso, pondre "Estic de vacances". Cuando lo escribas, lo debes guardar clicando al boton inferior, "desa els canvis".
+
+<img width="542" height="522" alt="image" src="https://github.com/user-attachments/assets/7e6937d8-b5b5-4431-8673-fa1ccaea1910" />
+
+
+
+
 
 
 
