@@ -28,3 +28,7 @@ En este trabajo, habiamos de explicar 6 herramientas de la suite de google.
 <img width="1000" height="500" alt="imatge" src="https://github.com/user-attachments/assets/f370c8b8-fdc8-4d74-81fe-6eec0b7e52ec" />
 
 **Google Hotels**, una aplicació gens coneguda de Google que serveix per comprar hotels i alquilar-los. Serveix sobretot per a gent que viatja frequentment.
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/356a885c-05b0-4a1b-9124-8a3e2279a6a5" />
+
+
+
