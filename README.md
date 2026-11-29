@@ -30,5 +30,38 @@ En este trabajo, habiamos de explicar 6 herramientas de la suite de google.
 **Google Hotels**, una aplicació gens coneguda de Google que serveix per comprar hotels i alquilar-los. Serveix sobretot per a gent que viatja frequentment.
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/356a885c-05b0-4a1b-9124-8a3e2279a6a5" />
 
+# Diferencias entre IMAP i POP3
+
+IMAP y POP3 son protocolos de correo electronico, estos permiten recibir y ver emails a traves de un servidor. La diferencia mas grande entre estos dos es como se gestionan los mensajes.
+
+En IMAP, los correos permanecen en el servidor y se sincronizan automaticamente si se entra a uno. Por ejemplo, si se lee un correo desde la misma cuenta en un movil, y se entra en la cuenta desde el ordenador, ya saldra como leido.
+
+En el protocolo POP3, los correos se descargan directamente desde el servidor al dispositivo. Es probable que al abrir el mismo correo desde dispositivos diferentes no muestre que este se haya leido.
+
+# Creacion de etiqueta "institut"
+
+Para crear la etiqueta del instituto, se debe estar en la parte principal del correo. Y luego, clicar al simbolo de "+", justo en la parte derecha de etiquetas.
+
+<img width="540" height="512" alt="image" src="https://github.com/user-attachments/assets/c264dd7c-91d7-4af5-a53d-8af13247a014" />
+
+Al clicarle, te saldra esta interfaz, se pone el nombre que quieras dentro del recuadro naranja, y luego, se crea la etiqueta clicandole a "crear" 
+
+<img width="547" height="518" alt="image" src="https://github.com/user-attachments/assets/c9bd94b4-3939-48b0-810f-49f01bee619b" />
+
+Para cambiarle el color, se clica en la parte principal del correo a los tres puntos, al lado de la etiqueta en si. Cuando se haga, saldran varias opciones, se clica a "Color de la etiqueta" para canviarlo.
+
+<img width="545" height="524" alt="image" src="https://github.com/user-attachments/assets/5747e32c-bff5-4994-bad7-d76d22fc679e" />
+
+
+# Creacion de los cinco filtros
+
+Para crear los filtros, se deben crear desde el apartado princiapl de Gmail, en la parte superior, al lado de la barra de busquedas, hay un boton con 3 lineas, se clica alli.
+
+<img width="540" height="512" alt="image" src="https://github.com/user-attachments/assets/8a0406b7-377e-4700-940b-03cf32722059" />
+
+<img width="529" height="445" alt="image" src="https://github.com/user-attachments/assets/99b4e677-d1bd-46fe-873e-00abd385b765" />
+
+
+
 
 
