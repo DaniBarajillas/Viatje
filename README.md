@@ -177,11 +177,11 @@ En mi correo, las tres comprovaciones han sido validadas.
 | 3 | Filtre publicidad | Canvia la categoria del correo | Imagen 17 |
 | 4 | Filtro profesor 1 | El correo se vuelve importante | Imagen 17 |
 | 5 | Filtro profesor 2 | El correo se vuelve importante| Imagen 17 |
-| 6 | Respuesta automatica | El mensaje "estic de vacances" se envia correctamente | Imatges 21, 22 i 23 |
-| 7 | Enviamento del correo | Llega a la segunda cuenta | Imatge 22 |
-| 8 | Recepcion del correo | Se pone la etiqueta correspondiente | Apartat «Crear els filtres» |
-| 9 | Respuesta en el correo | Llega a la cuenta principal | Imatges 25 i 26 |
-| 10 | Comprovacion de la seguridad | Ver si SPF, DKIM i DMARC estan habilidatos | Imatge 27 |
+| 6 | Respuesta automatica | El mensaje "estic de vacances" se envia correctamente | Imagen 21 |
+| 7 | Enviamento del correo | Llega a la segunda cuenta | Imagen 22 |
+| 8 | Recepcion del correo | Se pone la etiqueta correspondiente | Imagen 22 |
+| 9 | Respuesta en el correo | Llega a la cuenta principal | Imatges 23 |
+| 10 | Comprovacion de la seguridad | Ver si SPF, DKIM i DMARC estan habilidatos | Imatge 25 |
 
 
 
