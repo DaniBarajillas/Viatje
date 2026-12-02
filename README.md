@@ -173,10 +173,10 @@ En mi correo, las tres comprovaciones han sido validadas.
 | Numero | Prueba | Resultado | Imagen donde se pueda comprovar |
 |---|---|---|---|
 | 1 | Etiqueta del instituto | Aparece de color verde | Imagen 9 |
-| 2 | Filtro puig | Existe y se puede aplicar | Imatge 12 |
-| 3 | Filtre publicidad | Canvia la categoria del correo | Imatge 16 |
-| 4 | Filtro profesor 1 | El correo se vuelve importante | Imatges 13 i 15 |
-| 5 | Filtro profesor 2 | El correo se vuelve importante| Imatges 14 i 15 |
+| 2 | Filtro puig | Existe y se puede aplicar | Imagen 17 |
+| 3 | Filtre publicidad | Canvia la categoria del correo | Imagen 17 |
+| 4 | Filtro profesor 1 | El correo se vuelve importante | Imagen 17 |
+| 5 | Filtro profesor 2 | El correo se vuelve importante| Imagen 17 |
 | 6 | Respuesta automatica | El mensaje "estic de vacances" se envia correctamente | Imatges 21, 22 i 23 |
 | 7 | Enviamento del correo | Llega a la segunda cuenta | Imatge 22 |
 | 8 | Recepcion del correo | Se pone la etiqueta correspondiente | Apartat «Crear els filtres» |
