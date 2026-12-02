@@ -10,26 +10,33 @@ En este trabajo, habiamos de explicar 6 herramientas de la suite de google.
 
 **Google Docs**, sirve para crear, editar y guardar documentos. Es muy util para estudiantes y trabajadores para crear textos y informes
 
-<img width="300" height="300" alt="imatge" src="https://github.com/user-attachments/assets/7b940a1f-429d-4728-94aa-7895241c4b49" /> (imagen 1)
+<img width="300" height="300" alt="imatge" src="https://github.com/user-attachments/assets/7b940a1f-429d-4728-94aa-7895241c4b49" /> 
+(imagen 1)
 
 **Google Slides**, util para hacer diferentes presentaciones, sobretodo en el ambitoe scolar, siendo asi bastante util para los estudiantes. Tambien se pueden crear presentaciones mas serias en esta aplicacion.
 
 <img width="473" height="456" alt="imatge" src="https://github.com/user-attachments/assets/465d9761-096f-4050-a768-ae1185c80b07" />
+(imagen 2)
 
 **Google Sheets**, tiene como utilidad principal crear proyectos estadisticos, aun que tambien se puede utilizar para hacer horarios, presupuestos y recopilacion de datos. Sirve sobretodo en el ambito empresarial, pero tambien es util en las escuelas para diferentes proyectos.
 
 <img width="467" height="428" alt="imatge" src="https://github.com/user-attachments/assets/80ead2af-f4c7-46b8-a7df-b42f40aff73b" />
+(imagen 3)
 
 **Google Forms**, es la forma mas sencilla de hacer formularios mediante la suite de Google. Deja crearlos y exportarlos a Google Sheets luego de tener las respuestas. Es especialmente util cuando se quieren conseguir datos. 
 
 <img width="738" height="414" alt="imatge" src="https://github.com/user-attachments/assets/de6cb0c6-a845-4b28-b588-0aec1b272c42" />
+(imagen 4)
 
 **Google Drive**, la aplicacion mas util cuando se deben guardar proyectos en la nube. Se usa principalmente para compartir los proyectos de las otras herramientas del suite, es usado por cualquiera pero brilla en los ambitos tanto escolares como empresariales.
 
 <img width="1000" height="500" alt="imatge" src="https://github.com/user-attachments/assets/f370c8b8-fdc8-4d74-81fe-6eec0b7e52ec" />
+(imagen 5)
 
 **Google Hotels**, una aplicació gens coneguda de Google que serveix per comprar hotels i alquilar-los. Serveix sobretot per a gent que viatja frequentment.
+
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/356a885c-05b0-4a1b-9124-8a3e2279a6a5" />
+(imagen 6)
 
 # Diferencias entre IMAP i POP3
 
@@ -44,14 +51,17 @@ En el protocolo POP3, los correos se descargan directamente desde el servidor al
 Para crear la etiqueta del instituto, se debe estar en la parte principal del correo. Y luego, clicar al simbolo de "+", justo en la parte derecha de etiquetas.
 
 <img width="540" height="512" alt="image" src="https://github.com/user-attachments/assets/c264dd7c-91d7-4af5-a53d-8af13247a014" />
+(imagen 7)
 
 Al clicarle, te saldra esta interfaz, se pone el nombre que quieras dentro del recuadro naranja, y luego, se crea la etiqueta clicandole a "crear" 
 
 <img width="547" height="518" alt="image" src="https://github.com/user-attachments/assets/c9bd94b4-3939-48b0-810f-49f01bee619b" />
+(imagen 8)
 
 Para cambiarle el color, se clica en la parte principal del correo a los tres puntos, al lado de la etiqueta en si. Cuando se haga, saldran varias opciones, se clica a "Color de la etiqueta" para canviarlo.
 
 <img width="545" height="524" alt="image" src="https://github.com/user-attachments/assets/5747e32c-bff5-4994-bad7-d76d22fc679e" />
+(imagen 9)
 
 
 # Creacion de los cinco filtros
@@ -59,35 +69,43 @@ Para cambiarle el color, se clica en la parte principal del correo a los tres pu
 Para crear los filtros, se deben crear desde el apartado princiapl de Gmail, en la parte superior, al lado de la barra de busquedas, hay un boton con 3 lineas, se clica alli.
 
 <img width="540" height="512" alt="image" src="https://github.com/user-attachments/assets/8a0406b7-377e-4700-940b-03cf32722059" />
+(imagen 10)
 
 Una vez clicado, saldra mas informacion, dentro de "Conté les paraules" se pone la palabra que quieras filtrar, en este caso, "Puig".
 
 <img width="529" height="445" alt="image" src="https://github.com/user-attachments/assets/99b4e677-d1bd-46fe-873e-00abd385b765" />
+(imagen 11)
 
 Cuando tengas tu filtro ya preparado, se clica a "Crea un filtre" para crearlo.
 
 <img width="526" height="405" alt="image" src="https://github.com/user-attachments/assets/be2932ba-e9f6-4289-aa60-432999d10bf1" />
+(imagen 12)
 
 Saldra una nueva interfaz, para aplicar el filtro dentro de la etiqueta, se clica en "Aplica la etiqueta" y al nombre de la etiqueta.
 
 <img width="542" height="503" alt="image" src="https://github.com/user-attachments/assets/3b95c326-9493-456d-8ad7-a271a560eb68" />
+(imagen 13)
 
 Ahora, para crear los demas filtros, se hace el mismo procedimiento, pero cambiando las palabras por lo deseado.
 
 Si se quiere revisar todos los filtros creados, se tienen que seguir una serie de pasos. Primeramente, se clica al engranaje de arriba a la derecha de la interfaz.
 
 <img width="555" height="529" alt="image" src="https://github.com/user-attachments/assets/f7fa8c5b-92ce-425b-83cf-02d875f230d9" />
+(imagen 14)
 
 Luego, se clica a "Mostrar toda la configuración"
 
 <img width="554" height="521" alt="image" src="https://github.com/user-attachments/assets/f1a3222a-9609-4fea-9bd2-4f934461ef36" />
+(imagen 15)
 
 Cuando se clique, se abrira un nuevo menu. Se le debe de dar a "Filtros y direcciones bloqueadas"
 
 <img width="549" height="504" alt="image" src="https://github.com/user-attachments/assets/9db4ae47-bf32-4de9-bbb3-fb1017c3455c" />
+(imagen 16)
 
 Ahora, se podran ver todos los filtros dentro de tu cuenta de Gmail. 
 <img width="549" height="518" alt="image" src="https://github.com/user-attachments/assets/e930b112-735d-4dd8-93aa-e637a05ceca5" />
+(imagen 17)
 
 # Respuesta automatica "De vacaciones"
 
@@ -96,36 +114,43 @@ Para activar una respuesta automatica, en este caso, "Estic de vacances", se tie
 Primeramente, se clica al engranaje en la parte superior derecha de la interfaz.
 
 <img width="551" height="522" alt="image" src="https://github.com/user-attachments/assets/c1dd31b3-8360-4120-bf82-5321d425ea60" />
+(imagen 18)
 
 Luego, se clica a "mostra tota la configuració"
 
 <img width="537" height="510" alt="image" src="https://github.com/user-attachments/assets/39ac28bc-00a1-4267-ae45-8f552ccfd165" />
+(imagen 19)
 
 Una vez dentro, asegurate de estar en la parte "general", y despues, arrastra el cursor hasta el final. Se podra observar como hay un apartado donde pone "Resposta automatica desactivada". Si lo esta, activala
 
 <img width="548" height="522" alt="image" src="https://github.com/user-attachments/assets/72f0886b-5671-4b8f-af66-ed9b9fca830e" />
+(imagen 20)
 
 Dentro del apartado "Missatge" se escribe el mensaje que quieras que se envie automaticamente cuando esta opcion este activada. En mi caso, pondre "Estic de vacances". Cuando lo escribas, lo debes guardar clicando al boton inferior, "desa els canvis".
 
 <img width="542" height="522" alt="image" src="https://github.com/user-attachments/assets/7e6937d8-b5b5-4431-8673-fa1ccaea1910" />
+(imagen 21)
 
 # Comprovacion del acceso
 
 Dentro del apartado anterior de configuracion, se puede revisar si el reenviamento POP o IMAP esta activado.
 
 <img width="946" height="980" alt="image" src="https://github.com/user-attachments/assets/b99d5c6c-1d6f-43d8-b427-d5fb1f0a14f8" />
+(imagen 22)
 
 # Parametros de los servicios de correos
 
 He estado leyendo la guia ajuntada al repositorio de github del professor, y se puede ver que hay una tabla ya establecida:
 
 <img width="808" height="378" alt="image" src="https://github.com/user-attachments/assets/ae0ce52b-0328-496b-852b-298d2441ce84" />
+(imagen 23)
 
 # Prueba de mensaje desde otra cuenta
 
 Ahora, probare el envio automatico del mensaje "estic de vacances" enviando un correo desde otra cuenta
 
 <img width="952" height="882" alt="image" src="https://github.com/user-attachments/assets/2bd926e0-892f-4d5a-bbc2-fc04e39206e4" />
+(imagen 24)
 
 Se ve en la imagen como la respuesta automatica funciona correctamente
 
@@ -139,15 +164,16 @@ DMARC: Evita las suplantaciones de identidad
 En mi correo, las tres comprovaciones han sido validadas.
 
 <img width="916" height="916" alt="image" src="https://github.com/user-attachments/assets/43832783-47ce-4609-8319-45709069ab38" />
+(imagen 25)
 
 # Lista de pruebas del correo electronico
 
 # Llista de proves del correu electrònic
 
-| Núm. | Prova | Resultat esperat | On es pot comprovar? |
+| Numero | Prueba | Resultado | Imagen donde se pueda comprovar |
 |---|---|---|---|
-| 1 | Etiqueta del instituto | Aparece de color verde | Imatge 10 |
-| 2 | Filtro puig | Exist y se puede aplicar | Imatge 12 |
+| 1 | Etiqueta del instituto | Aparece de color verde | Imagen 9 |
+| 2 | Filtro puig | Existe y se puede aplicar | Imatge 12 |
 | 3 | Filtre publicidad | Canvia la categoria del correo | Imatge 16 |
 | 4 | Filtro profesor 1 | El correo se vuelve importante | Imatges 13 i 15 |
 | 5 | Filtro profesor 2 | El correo se vuelve importante| Imatges 14 i 15 |
