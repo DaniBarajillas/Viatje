@@ -9,6 +9,7 @@
 En este trabajo, habiamos de explicar 6 herramientas de la suite de google.
 
 **Google Docs**, sirve para crear, editar y guardar documentos. Es muy util para estudiantes y trabajadores para crear textos y informes
+
 <img width="300" height="300" alt="imatge" src="https://github.com/user-attachments/assets/7b940a1f-429d-4728-94aa-7895241c4b49" /> (imagen 1)
 
 **Google Slides**, util para hacer diferentes presentaciones, sobretodo en el ambitoe scolar, siendo asi bastante util para los estudiantes. Tambien se pueden crear presentaciones mas serias en esta aplicacion.
