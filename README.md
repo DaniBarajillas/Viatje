@@ -108,7 +108,53 @@ Dentro del apartado "Missatge" se escribe el mensaje que quieras que se envie au
 
 <img width="542" height="522" alt="image" src="https://github.com/user-attachments/assets/7e6937d8-b5b5-4431-8673-fa1ccaea1910" />
 
+# Comprovacion del acceso
 
+Dentro del apartado anterior de configuracion, se puede revisar si el reenviamento POP o IMAP esta activado.
+
+<img width="946" height="980" alt="image" src="https://github.com/user-attachments/assets/b99d5c6c-1d6f-43d8-b427-d5fb1f0a14f8" />
+
+# Parametros de los servicios de correos
+
+He estado leyendo la guia ajuntada al repositorio de github del professor, y se puede ver que hay una tabla ya establecida:
+
+<img width="808" height="378" alt="image" src="https://github.com/user-attachments/assets/ae0ce52b-0328-496b-852b-298d2441ce84" />
+
+# Prueba de mensaje desde otra cuenta
+
+Ahora, probare el envio automatico del mensaje "estic de vacances" enviando un correo desde otra cuenta
+
+<img width="952" height="882" alt="image" src="https://github.com/user-attachments/assets/2bd926e0-892f-4d5a-bbc2-fc04e39206e4" />
+
+Se ve en la imagen como la respuesta automatica funciona correctamente
+
+# Comprovacion de SPF, DKIM i DMARC
+
+He abierto el mensaje original para comprovar la seguretat del correo enviado, pero antes revise que es cada termino.
+SPF: Comprueba si el servidor autoriza o no el enviamento de los correos
+DKIM: Comprueba si la firma del correo sigue valida.
+DMARC: Evita las suplantaciones de identidad
+
+En mi correo, las tres comprovaciones han sido validadas.
+
+<img width="916" height="916" alt="image" src="https://github.com/user-attachments/assets/43832783-47ce-4609-8319-45709069ab38" />
+
+# Lista de pruebas del correo electronico
+
+# Llista de proves del correu electrònic
+
+| Núm. | Prova | Resultat esperat | On es pot comprovar? |
+|---|---|---|---|
+| 1 | Etiqueta Institut | Apareix en color verd | Imatge 10 |
+| 2 | Filtre «puig» | Aplica l'etiqueta Institut | Imatge 12 |
+| 3 | Filtre «publicitat» | Arxiva el correu i canvia la categoria | Imatge 16 |
+| 4 | Filtre del primer professor | Marca el correu com a important | Imatges 13 i 15 |
+| 5 | Filtre del segon professor | Marca el correu com a important | Imatges 14 i 15 |
+| 6 | Resposta automàtica | Envia el missatge de vacances | Imatges 21, 22 i 23 |
+| 7 | Enviament de correu | Arriba a l'altre compte | Imatge 22 |
+| 8 | Recepció del correu | Aplica l'etiqueta corresponent | Apartat «Crear els filtres» |
+| 9 | Resposta al correu | Arriba al compte inicial | Imatges 25 i 26 |
+| 10 | Comprovació de seguretat | Comprova SPF, DKIM i DMARC | Imatge 27 |
 
 
 
