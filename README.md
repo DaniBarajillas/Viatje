@@ -310,18 +310,18 @@ Tambien comprove si mi cuenta tenia activada la verificacion en dos pasos, cosa 
 
 | Numero | Prueba | Resultado | Imagen donde se pueda comprovar |
 |---|---|---|---|
-| 1 | Creacion del calendario | El calendario se crea | Imagen 9 |
-| 2 | Esdevenimientos  | Aparece un esdevenimiento por dia | Imagen 9 |
-| 3 | Esdevenimiento repetido| Se repite cada dia | Imagen 17 |
-| 4 | La repeticion acaba? | Acaba el ultimo dia del viaje (13 de diciembre) | Imagen 17 |
-| 5 | Invitacion | La segunda cuenta puede responder a la invitacion y se envia correctamente| Imagen 17 |
-| 6 | Comparticion del calendario| La cuenta tiene acceso al calendario | Imagen 21 |
-| 7 | Permisos del calendario| Puede consultar detalles, pero no modificarlos| Imagen 22 |
-| 8 | Ruta correcta | La ruta vuelve al punto de salida | Imagen 22 |
+| 1 | Creacion del calendario | El calendario se crea | Imagen 32 |
+| 2 | Esdevenimientos  | Aparece un esdevenimiento por dia | Imagen 33 |
+| 3 | Esdevenimiento repetido| Se repite cada dia | Imagen 36 |
+| 4 | La repeticion acaba? | Acaba el ultimo dia del viaje (13 de diciembre) | Imagen 36 |
+| 5 | Invitacion | La segunda cuenta puede responder a la invitacion y se envia correctamente| Imagen 37 |
+| 6 | Comparticion del calendario| La cuenta tiene acceso al calendario | Imagen 42 |
+| 7 | Permisos del calendario| Puede consultar detalles, pero no modificarlos| Imagen 43 |
+| 8 | Ruta correcta | La ruta vuelve al punto de salida | Imagen 26  |
 | 9 | Paradas establecidas | Todas las paradas de la ruta se pueden ver. | Imagen 26 |
-| 10 | Invitacion correcta | Se acepta la invitacion y es enviada | Imatge 25 |
+| 10 | Invitacion correcta | Se acepta la invitacion y es enviada | Imatge 41 |
 
-
+32, 33, 36, 36 , 37 , 42, 43, 26, 41
 
 
 
