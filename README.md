@@ -252,15 +252,29 @@ Una vez creado todos los esdevenimientos y las tareas, el resultado del calendar
 En la foto anterior se puede ver que el esdevenimiento "Hora de comer" se repite por todos los dias del viaje. Para que este esdevenimiento se muestre repetido dia por dia, he tenido que activar la opcion de repeticion y poner que se repita una semana entera, hasta el final del viaje.
 
 <img width="1501" height="720" alt="image" src="https://github.com/user-attachments/assets/049127b2-4651-4b3a-8fb2-c24f7345a38c" />
+(Imagen 36)
+
+He compartido un esdevenimiento hacia mi otra cuenta, y, a su correo, ha llegado una notificacion indicando si se quiere unir o no al esdevenimiento, en mi caso, clique que si.
+<img width="1557" height="354" alt="image" src="https://github.com/user-attachments/assets/605dab9c-da82-4d35-9cd4-ac4c17d36307" />
+
 
 Ahora, he compartido todo el calendario con mi cuenta secundaria, para probar si podia responder i agregar un recordatorio. Para hacerlo, he entrado dentro de la configuración del calendario, y simplemente le di permisos a mi cuenta secundaria.
 
 <img width="1515" height="651" alt="image" src="https://github.com/user-attachments/assets/696816ee-4e91-4fb7-8c37-f505a1c20553" />
-(Imagen 36)
+(Imagen 37)
 
 Una vez entregado los permisos, mi segunda cuenta recibio una invitacion mediante Gmail para unirse al calendario.
 
 <img width="1575" height="668" alt="image" src="https://github.com/user-attachments/assets/6c0180ca-e5a0-4f12-9787-7ed988e90691" />
+(Imagen 38)
+
+Desde mi otra cuenta he podido ver que he podido habilitar el calendario de mi otra cuenta hacia esta:
+
+<img width="1913" height="895" alt="image" src="https://github.com/user-attachments/assets/ce211ced-775f-46b5-8fdb-899ea30246f1" />
+(Imagen 39)
+
+
+
 
 
 
