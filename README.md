@@ -265,22 +265,49 @@ Cuando mi otra cuenta acepto la invitacion, el propio calendario puso automatica
 
 # Lista de tareas con reservas i fechas limites.
 
-He ido a crear
+He ido a crear todas las tareas con sus fechas limites:
+<img width="1916" height="907" alt="image" src="https://github.com/user-attachments/assets/959b9f34-a6c5-47cf-93d9-f43b6b86fe3a" /> 
+(Imagen 39)
+
+# Compartir con otra cuenta
 
 Ahora, he compartido todo el calendario con mi cuenta secundaria, para probar si podia responder i agregar un recordatorio. Para hacerlo, he entrado dentro de la configuración del calendario, y simplemente le di permisos a mi cuenta secundaria.
 
 <img width="1515" height="651" alt="image" src="https://github.com/user-attachments/assets/696816ee-4e91-4fb7-8c37-f505a1c20553" />
-(Imagen 39)
+(Imagen 40)
 
 Una vez entregado los permisos, mi segunda cuenta recibio una invitacion mediante Gmail para unirse al calendario.
 
 <img width="1575" height="668" alt="image" src="https://github.com/user-attachments/assets/6c0180ca-e5a0-4f12-9787-7ed988e90691" />
-(Imagen 40)
+(Imagen 41)
 
 Desde mi otra cuenta he podido ver que he podido habilitar el calendario de mi otra cuenta hacia esta:
 
 <img width="1913" height="895" alt="image" src="https://github.com/user-attachments/assets/ce211ced-775f-46b5-8fdb-899ea30246f1" />
-(Imagen 41)
+(Imagen 42)
+
+Por ultimo, he agregado todos los permisos hacia esta cuenta:
+
+<img width="1301" height="578" alt="image" src="https://github.com/user-attachments/assets/7f93f61b-070c-4290-9efd-7935f2eabf05" />
+(Imagen 43)
+
+# Fase 4
+
+# Comprovaciones de permisos
+
+He visto los permisos que he adquirido a diferentes usuarios, los unicos relevantes son los del calendario, que se pueden comprovar en la imagen 43. Tambien he revisado los permisos de la hoja de calculo de los presupuestos, y he visto que son correctos:
+
+<img width="635" height="556" alt="image" src="https://github.com/user-attachments/assets/fb70c8f7-62ad-4383-8ba9-a34e6f86c381" /> (Imagen 44)
+
+# Verificacion en dos pasos
+
+Tambien comprove si mi cuenta tenia activada la verificacion en dos pasos, cosa que si la tiene, ya que esta activada desde la tarea anterior.
+
+<img width="1327" height="615" alt="image" src="https://github.com/user-attachments/assets/6236b9f8-fc32-4d89-a77b-e39613a7f640" />
+(Imagen 45)
+
+
+
 
 
 
