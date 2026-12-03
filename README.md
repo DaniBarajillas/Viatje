@@ -255,23 +255,32 @@ En la foto anterior se puede ver que el esdevenimiento "Hora de comer" se repite
 (Imagen 36)
 
 He compartido un esdevenimiento hacia mi otra cuenta, y, a su correo, ha llegado una notificacion indicando si se quiere unir o no al esdevenimiento, en mi caso, clique que si.
-<img width="1557" height="354" alt="image" src="https://github.com/user-attachments/assets/605dab9c-da82-4d35-9cd4-ac4c17d36307" />
 
+<img width="1557" height="354" alt="image" src="https://github.com/user-attachments/assets/605dab9c-da82-4d35-9cd4-ac4c17d36307" /> 
+(Imagen 37)
+
+Cuando mi otra cuenta acepto la invitacion, el propio calendario puso automaticamente que atenderia a este mismo.
+<img width="789" height="456" alt="image" src="https://github.com/user-attachments/assets/3e578b87-bdc8-4f33-a258-dc31af2d88aa" />
+(Imagen 38)
+
+# Lista de tareas con reservas i fechas limites.
+
+He ido a crear
 
 Ahora, he compartido todo el calendario con mi cuenta secundaria, para probar si podia responder i agregar un recordatorio. Para hacerlo, he entrado dentro de la configuración del calendario, y simplemente le di permisos a mi cuenta secundaria.
 
 <img width="1515" height="651" alt="image" src="https://github.com/user-attachments/assets/696816ee-4e91-4fb7-8c37-f505a1c20553" />
-(Imagen 37)
+(Imagen 39)
 
 Una vez entregado los permisos, mi segunda cuenta recibio una invitacion mediante Gmail para unirse al calendario.
 
 <img width="1575" height="668" alt="image" src="https://github.com/user-attachments/assets/6c0180ca-e5a0-4f12-9787-7ed988e90691" />
-(Imagen 38)
+(Imagen 40)
 
 Desde mi otra cuenta he podido ver que he podido habilitar el calendario de mi otra cuenta hacia esta:
 
 <img width="1913" height="895" alt="image" src="https://github.com/user-attachments/assets/ce211ced-775f-46b5-8fdb-899ea30246f1" />
-(Imagen 39)
+(Imagen 41)
 
 
 
