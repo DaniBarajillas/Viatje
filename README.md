@@ -321,8 +321,6 @@ Tambien comprove si mi cuenta tenia activada la verificacion en dos pasos, cosa 
 | 9 | Paradas establecidas | Todas las paradas de la ruta se pueden ver. | Imagen 26 |
 | 10 | Invitacion correcta | Se acepta la invitacion y es enviada | Imatge 41 |
 
-32, 33, 36, 36 , 37 , 42, 43, 26, 41
-
 
 
 
