@@ -306,6 +306,22 @@ Tambien comprove si mi cuenta tenia activada la verificacion en dos pasos, cosa 
 <img width="1327" height="615" alt="image" src="https://github.com/user-attachments/assets/6236b9f8-fc32-4d89-a77b-e39613a7f640" />
 (Imagen 45)
 
+# Lista de pruebas del calendario
+
+| Numero | Prueba | Resultado | Imagen donde se pueda comprovar |
+|---|---|---|---|
+| 1 | Creacion del calendario | El calendario se crea | Imagen 9 |
+| 2 | Esdevenimientos  | Aparece un esdevenimiento por dia | Imagen 9 |
+| 3 | Esdevenimiento repetido| Se repite cada dia | Imagen 17 |
+| 4 | La repeticion acaba? | Acaba el ultimo dia del viaje (13 de diciembre) | Imagen 17 |
+| 5 | Invitacion | La segunda cuenta puede responder a la invitacion y se envia correctamente| Imagen 17 |
+| 6 | Comparticion del calendario| La cuenta tiene acceso al calendario | Imagen 21 |
+| 7 | Permisos del calendario| Puede consultar detalles, pero no modificarlos| Imagen 22 |
+| 8 | Ruta correcta | La ruta vuelve al punto de salida | Imagen 22 |
+| 9 | La segunda cuenta puede acceder| La cuenta puede acceder | Imatges 23 |
+| 10 | Invitacion correcta | Se acepta la invitacion y es enviada | Imatge 25 |
+
+
 
 
 
