@@ -190,6 +190,14 @@ Yo he elegido hacer mi viaje hacia la parte norte de Espanya, ya que es donde me
 
 Visitare 3 ciudades, empezando por Pamplona, donde me alojare 2 dias, luego a Bilbao, donde tambien estare 2 dias, y por ultimo, a San Sebastian, que estare 3 dias. Google maps posa que son 1307 kilometres, tant l'ida com la volta en cotxe. He escollit aquests transport perque es el més economic per anar-hi i per transportarme per les ciutats.
 
+El pressupuesto maximo de todo el viaje son de 1.500$, que incluyen el transporte, el alojamiento i la comida.
+
+<img width="1919" height="966" alt="imatge" src="https://github.com/user-attachments/assets/7d36ffce-e308-4266-95f3-c35548c38850" />
+(Imagen 26)
+
+
+
+
 
 
 
