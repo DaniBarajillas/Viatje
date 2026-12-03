@@ -207,7 +207,7 @@ En el texto "Dentro del presupuesto", si se clica, sale la formula cual se calcu
 <img width="474" height="438" alt="imatge" src="https://github.com/user-attachments/assets/8ae6abc0-9973-4988-b18d-c2b29acfa0aa" />
 (Imagen 28)
 
-[Hoja de calculo](https://docs.google.com/spreadsheets/d/13qCKlu5KY9AmiLC1MAA2YbzV5RrnvIuc6jaJeLLvGfQ/edit?usp=sharing)
+(Hoja de calculo)[https://docs.google.com/spreadsheets/d/13qCKlu5KY9AmiLC1MAA2YbzV5RrnvIuc6jaJeLLvGfQ/edit?usp=sharing]
 
 
 
