@@ -209,6 +209,66 @@ En el texto "Dentro del presupuesto", si se clica, sale la formula cual se calcu
 
 [Hoja de calculo](https://docs.google.com/spreadsheets/d/13qCKLu5KY9AmILC1MAA2YbzV5Rrnvluc6jaJeLLvGfQ/edit?usp=sharing)
 
+# Creacion del calendario.
+
+Ahora, mostrare los pasos que he seguido para crear el calendario y añadir todo lo necessario.
+
+Primero, clique a los 9 puntos, al lado de la foto de perfil, y busque la opcion del calendario.
+
+<img width="309" height="496" alt="image" src="https://github.com/user-attachments/assets/0af5a9af-016a-4091-90ad-e04041114b2f" />
+(Imagen 29)
+
+En la pestaña principal del calendario, se clica al simbolo de "+", en la parte inferior izquierda
+
+<img width="1510" height="711" alt="image" src="https://github.com/user-attachments/assets/e12d76ca-0337-4719-89da-2646d4def2f4" />
+(Imagen 30)
+
+Se clica a "Crear un calendario nuevo" para crearlo.
+
+<img width="1473" height="688" alt="image" src="https://github.com/user-attachments/assets/177ecf96-0c95-4261-ae5a-f7b26136ceb2" />
+(Imagen 31)
+
+Se escribe el nombre del calendario en el recuadro naranja. Cuando todo este configurado, se clica a "crear calendario"
+
+<img width="1508" height="705" alt="image" src="https://github.com/user-attachments/assets/d7273d9e-0da6-4bd9-8298-5ba515dd8bf2" />
+(Imagen 32)
+
+Ahora, para crear un esdevenimiento, he tenido que clicar a "crear", y luego, a "esdeveniment nou"
+
+<img width="1884" height="885" alt="image" src="https://github.com/user-attachments/assets/ba1606e5-9b72-422a-b873-b7298f54c4cb" />
+(Imagen 33)
+
+Despues, se agrega el nombre y la fecha del esdevenimiento.
+<img width="1917" height="899" alt="image" src="https://github.com/user-attachments/assets/299695b9-8695-43b4-9e95-2ec7741176d8" />
+(Imagen 34)
+
+Una vez creado todos los esdevenimientos y las tareas, el resultado del calendario a acabado asi:
+
+<img width="1919" height="840" alt="image" src="https://github.com/user-attachments/assets/d34eedae-393f-44b3-a5bf-a1275c4a5492" />
+(Imagen 35)
+
+# Esdevenimiento repetido y invitar a un compañero
+
+En la foto anterior se puede ver que el esdevenimiento "Hora de comer" se repite por todos los dias del viaje. Para que este esdevenimiento se muestre repetido dia por dia, he tenido que activar la opcion de repeticion y poner que se repita una semana entera, hasta el final del viaje.
+
+<img width="1501" height="720" alt="image" src="https://github.com/user-attachments/assets/049127b2-4651-4b3a-8fb2-c24f7345a38c" />
+
+Ahora, he compartido todo el calendario con mi cuenta secundaria, para probar si podia responder i agregar un recordatorio. Para hacerlo, he entrado dentro de la configuración del calendario, y simplemente le di permisos a mi cuenta secundaria.
+
+<img width="1515" height="651" alt="image" src="https://github.com/user-attachments/assets/696816ee-4e91-4fb7-8c37-f505a1c20553" />
+(Imagen 36)
+
+Una vez entregado los permisos, mi segunda cuenta recibio una invitacion mediante Gmail para unirse al calendario.
+
+<img width="1575" height="668" alt="image" src="https://github.com/user-attachments/assets/6c0180ca-e5a0-4f12-9787-7ed988e90691" />
+
+
+
+
+
+
+
+
 
 
 
