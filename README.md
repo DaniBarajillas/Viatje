@@ -199,6 +199,21 @@ El pressupuesto maximo de todo el viaje son de 1.500€, que incluyen el transpo
 
 Para hacer los calculos necesarios he hecho servir Google Sheets, muy util para poder crear formulas y tener el coste muy bien ordenado. Tambien he añadido la funcion IF, que nos deja comprovar si el precio de ese entorno entra en el presupuesto o no.
 
+<img width="253" height="433" alt="imatge" src="https://github.com/user-attachments/assets/51575c0e-155f-41a6-bf2d-a21cafa5dfe8" />
+(Imagen 27)
+
+En el texto "Dentro del presupuesto", si se clica, sale la formula cual se calcula si el numero de la columna C16 es superior a 1.500€
+
+<img width="474" height="438" alt="imatge" src="https://github.com/user-attachments/assets/8ae6abc0-9973-4988-b18d-c2b29acfa0aa" />
+(Imagen 28)
+
+Hoja de calculo [https://docs.google.com/spreadsheets/d/13qCKlu5KY9AmiLC1MAA2YbzV5RrnvIuc6jaJeLLvGfQ/edit?usp=sharing]
+
+
+
+
+
+
 
 
 
