@@ -1,4 +1,4 @@
-# Viaje a San Sebastian
+# Viaje al Norte
 
 <img width="1024" height="768" alt="imatge" src="https://github.com/user-attachments/assets/6a6557be-cda8-43cb-85a9-98cba28eb144" />
 
@@ -184,6 +184,11 @@ En mi correo, las tres comprovaciones han sido validadas.
 | 10 | Comprovacion de la seguridad | Ver si SPF, DKIM i DMARC estan habilidatos | Imatge 25 |
 
 
+# Viage
+
+Yo he elegido hacer mi viaje hacia la parte norte de Espanya, ya que es donde menos he viajado y me encantaria ir a verlo.
+
+Visitare 3 ciudades, empezando por Pamplona, donde me alojare 2 dias, luego a Bilbao, donde tambien estare 2 dias, y por ultimo, a San Sebastian, que estare 3 dias. Google maps posa que son 1307 kilometres, tant l'ida com la volta en cotxe. He escollit aquests transport perque es el més economic per anar-hi i per transportarme per les ciutats.
 
 
 
