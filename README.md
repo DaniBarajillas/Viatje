@@ -386,7 +386,7 @@ El presupuesto máximo de todo el viaje es de 1.500 €, que incluye el transpor
 
 
 
-<img width="1919" height="966" alt="imatge" src="https://github.com/user-attachments/assets/7d36ffce-e308-4266-95f3-c35548c38850" />
+<img width="1024" height="966" alt="imatge" src="https://github.com/user-attachments/assets/7d36ffce-e308-4266-95f3-c35548c38850" />
 
 (Imagen 26)
 
@@ -400,7 +400,7 @@ Para hacer los cálculos necesarios he utilizado Google Sheets, que es muy útil
 
 
 
-<img width="253" height="433" alt="imatge" src="https://github.com/user-attachments/assets/51575c0e-155f-41a6-bf2d-a21cafa5dfe8" />
+<img width="1024" height="433" alt="imatge" src="https://github.com/user-attachments/assets/51575c0e-155f-41a6-bf2d-a21cafa5dfe8" />
 
 (Imagen 27)
 
@@ -410,7 +410,7 @@ Al clicar en el texto "Dentro del presupuesto", aparece la fórmula que comprueb
 
 
 
-<img width="474" height="438" alt="imatge" src="https://github.com/user-attachments/assets/8ae6abc0-9973-4988-b18d-c2b29acfa0aa" />
+<img width="1024" height="438" alt="imatge" src="https://github.com/user-attachments/assets/8ae6abc0-9973-4988-b18d-c2b29acfa0aa" />
 
 (Imagen 28)
 
@@ -462,7 +462,7 @@ Se escribe el nombre del calendario en el recuadro naranja. Cuando todo esté co
 
 
 
-<img width="1508" height="705" alt="image" src="https://github.com/user-attachments/assets/d7273d9e-0da6-4bd9-8298-5ba515dd8bf2" />
+<img width="1024" height="705" alt="image" src="https://github.com/user-attachments/assets/d7273d9e-0da6-4bd9-8298-5ba515dd8bf2" />
 
 (Imagen 32)
 
@@ -472,7 +472,7 @@ Ahora, para crear un evento, he tenido que hacer clic en "crear" y, después, en
 
 
 
-<img width="1884" height="885" alt="image" src="https://github.com/user-attachments/assets/ba1606e5-9b72-422a-b873-b7298f54c4cb" />
+<img width="102" height="885" alt="image" src="https://github.com/user-attachments/assets/ba1606e5-9b72-422a-b873-b7298f54c4cb" />
 
 (Imagen 33)
 
@@ -480,7 +480,7 @@ Ahora, para crear un evento, he tenido que hacer clic en "crear" y, después, en
 
 Después, se añaden el nombre y la fecha del evento.
 
-<img width="1917" height="899" alt="image" src="https://github.com/user-attachments/assets/299695b9-8695-43b4-9e95-2ec7741176d8" />
+<img width="1024" height="899" alt="image" src="https://github.com/user-attachments/assets/299695b9-8695-43b4-9e95-2ec7741176d8" />
 
 (Imagen 34)
 
